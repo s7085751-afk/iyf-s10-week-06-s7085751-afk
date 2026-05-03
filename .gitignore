@@ -1,0 +1,21 @@
+# This is a comment - Git ignores everything after #
+
+# Hide API keys (IMPORTANT!)
+weather-app/config.js
+
+# Hide all .env files anywhere
+**/.env
+
+# Hide Python virtual environments
+**/venv/
+
+# Hide cache folders
+**/__pycache__/
+*.pyc
+
+# Hide VS Code settings
+.vscode/
+
+# Hide computer system files
+.DS_Store
+Thumbs.db
